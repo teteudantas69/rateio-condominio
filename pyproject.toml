@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rateio-condominio"
+version = "0.1.0"
+description = "Rateio de água, gás, energia e despesas de condomínio entre unidades, com fechamento em centavos"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Matheus Dantas" }]
+keywords = ["condominio", "rateio", "administracao", "agua", "gas", "energia"]
+
+[project.scripts]
+rateio-condominio = "rateio_condominio.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
